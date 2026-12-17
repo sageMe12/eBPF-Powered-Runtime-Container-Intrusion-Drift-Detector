@@ -1,6 +1,6 @@
 # eBPF Runtime Container Intrusion & Drift Detector
 
-An MVP multi-crate Rust security detector built with [Aya](https://aya-rs.dev/) that monitors running Docker containers, compares runtime process executions and outbound network connections against a JSON baseline profile (`baseline.json`), and streams drift alerts over a local WebSocket (`ws://127.0.0.1:9090/alerts`).
+An MVP multi-crate Rust security detector built with [Aya](https://aya-rs.dev/) that monitors running Docker containers, compares runtime process executions and outbound network connections against a JSON baseline profile (`baseline.json`), and streams drift alerts over a local WebSocket (`ws://127.0.0.1:9090/alerts`) , This tool detect the intrusion coming from network based attacks saved the instance in docker container analyse it then sends the alerts over web sockets running over host machine.
 
 ## Platform Support & Backends
 
